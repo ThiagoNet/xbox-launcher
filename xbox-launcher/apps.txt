@@ -1,0 +1,24 @@
+# Default apps for Xbox Launcher (package names, one per line)
+# Edit this file and rebuild, or pass --es apps "pkg1,pkg2" at install time
+
+# Streaming / Entertainment
+com.netflix.ninja
+com.disney.disneyplus
+com.amazon.aiv
+com.google.android.youtube.tv
+com.hulu.livingroomplus
+com.slingtv.sling
+tv.twitch.android.app
+
+# Gaming
+com.xbox.xboxapp
+com.sony.snei.psapp
+com.nintendo.znca
+com.steam.steamlink
+com.valvesoftware.steamlink
+com.google.android.play.games
+com.nvidia.tegrazone3
+
+# Utilities
+com.android.vending
+com.google.android.tv.remote.service

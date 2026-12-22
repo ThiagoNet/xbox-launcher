@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon: Xbox sphere on dark circle -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FF0A0A0A" android:pathData="M54,0a54,54 0,1 1,0 108a54,54 0,1 1,0 -108z" />
+    <group android:translateX="14" android:translateY="14">
+        <path android:fillColor="none" android:strokeColor="#FF107C10" android:strokeWidth="3"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M8,20 a20,20 0 1 1 0,0.001 M40,20 a20,20 0 1 1 0,0.001
+            M8,20 L40,20 M24,8 L24,32" />
+    </group>
+</vector>
