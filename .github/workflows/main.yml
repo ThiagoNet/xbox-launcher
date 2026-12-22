@@ -3,11 +3,7 @@ name: Build Xbox Launcher APK
   on:
     workflow_dispatch:
     push:
-      paths:
-        - 'xbox-launcher/**'
     pull_request:
-      paths:
-        - 'xbox-launcher/**'
 
   jobs:
     build:
@@ -32,20 +28,17 @@ name: Build Xbox Launcher APK
             build-tools-version: '34.0.0'
 
         - name: Make build script executable
-          run: chmod +x xbox-launcher/build.sh
+          run: chmod +x build.sh
 
         - name: Build APK
-          run: |
-            cd xbox-launcher
-            ./build.sh
+          run: ./build.sh
 
         - name: Verify APK
-          run: |
-            ls -la xbox-launcher/out/xbox-launcher.apk
+          run: ls -la out/xbox-launcher.apk
 
         - name: Upload APK artifact
           uses: actions/upload-artifact@v4
           with:
             name: xbox-launcher-apk
-            path: xbox-launcher/out/xbox-launcher.apk
+            path: out/xbox-launcher.apk
             retention-days: 30
